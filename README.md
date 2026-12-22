@@ -23,6 +23,16 @@ GitHub Pages 保留仓库路径前缀 `/travel/`，每次旅行使用独立子�
 
 本机后台服务可通过 `npm run preview:status` 查看，`npm run preview:install` 安装或重新加载，`npm run preview:uninstall` 移除。服务只监听 `127.0.0.1:4173`，日志保存在 `.local/`。修改内容后重新构建即可更新本地预览。
 
+## 多机器开发
+
+主要开发环境为 Lambda 服务器；Mac Mini 保留同步副本，两端通过同一个 GitHub 仓库同步。服务器连接信息和实际目录保存在各机器未跟踪的 `.local/development-environment.md` 中。
+
+- 开始工作前先检查 `git status`，工作区干净时运行 `git pull --ff-only`。
+- 在 Lambda 完成修改、验证、提交和 `git push`，再到 Mac Mini 运行 `git pull --ff-only`。
+- 如果需要在 Mac Mini 修改，也先拉取最新版本；完成后提交并推送，回到 Lambda 时再拉取。
+- 同一分支尽量只在一台机器上编辑；遇到本地改动或分支分叉时先保留现场并协调，不强制覆盖。
+- 各机器分别安装依赖并构建，`node_modules`、`.venv`、`dist` 和 `.local` 不通过 Git 同步。
+
 ## 本地运行
 
 需要 Node.js 22+、Python 3.12+。
