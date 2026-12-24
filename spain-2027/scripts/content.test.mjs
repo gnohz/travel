@@ -17,3 +17,14 @@ test('the public guide holds no private travel documents or personal details', a
   const terms = await read('../../.local/private-terms.txt').catch(() => '');
   for (const term of terms.split('\n').map(t => t.trim()).filter(Boolean)) assert.ok(!new RegExp(`\\b${term}\\b`, 'i').test(text), 'a private term is in the public data');
 });
+test('every place has a photo with its author, licence and source', async () => {
+  const data = JSON.parse(await read('../src/data/travel.json'));
+  const photos = JSON.parse(await read('../src/data/photos.json'));
+  assert.deepEqual(Object.keys(photos).sort(), data.places.map(p => p.id).sort());
+  for (const [id, p] of Object.entries(photos)) {
+    assert.ok(p.alt && p.author && /^(CC|Public)/.test(p.license), id);
+    assert.match(p.source, /^https:\/\/commons\.wikimedia\.org\//); assert.match(p.licenseUrl, /^https?:\/\/creativecommons\.org\//);
+    const file = await readFile(new URL(`../public/images/places/${id}.jpg`, import.meta.url));
+    assert.ok(file.length < 450_000, `${id} is too large for the offline copy`);
+  }
+});

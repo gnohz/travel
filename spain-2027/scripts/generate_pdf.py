@@ -1,8 +1,10 @@
 """Build the downloadable guide from the website's own JSON data."""
 import json
+from io import BytesIO
 from pathlib import Path
 from xml.sax.saxutils import escape
 from urllib.parse import quote
+from PIL import Image as Picture
 from reportlab import rl_config
 from reportlab.lib.colors import HexColor
 from reportlab.lib.pagesizes import A5
@@ -10,11 +12,13 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import HRFlowable, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Table, TableStyle
+from reportlab.platypus import HRFlowable, Image, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Table, TableStyle
 
 rl_config.invariant = 1
+rl_config.useA85 = 0
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / 'src/data/travel.json').read_text(encoding='utf-8'))
+photos = json.loads((ROOT / 'src/data/photos.json').read_text(encoding='utf-8'))
 places = {p['id']: p for p in data['places']}
 colors = {'sevilla': '#1a3f9c', 'madrid': '#a3134f', 'barcelona': '#00757c', 'air': '#10224a'}
 pdfmetrics.registerFont(TTFont('Noto', str(ROOT.parent / 'sedona-2026/scripts/fonts/NotoSansSC-Regular.ttf')))
@@ -64,7 +68,17 @@ for cid in ['sevilla', 'madrid', 'barcelona']:
         lines = [text(p['name'] + ('' if p['tier'] == 1 else '（有空再去）'), head), text(p['why'], body), text('孩子：' + p['kids'], small), text(f"要多久：{p['duration']}　票价：{p['price']}", small), text('时间：' + p['hours'], small)]
         if p.get('book'): lines.append(text('订票：' + p['book'], small))
         lines += [text('· ' + t, small) for t in p['tips']]
+        lines.append(link('中文介绍', p['about'], c))
         if p.get('url'): lines.append(link('官网', p['url'], c))
+        shot = photos[p['id']]
+        scale = min(W * .36 / shot['w'], 56 * mm / shot['h'])
+        small_copy = BytesIO()
+        with Picture.open(ROOT / f"public/images/places/{p['id']}.jpg") as original:
+            original.thumbnail((640, 640))
+            original.save(small_copy, 'JPEG', quality=78)
+        small_copy.seek(0)
+        image = Image(small_copy, shot['w'] * scale, shot['h'] * scale)
+        lines = [Table([[image, lines]], colWidths=[W * .4, W * .6], style=TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LEFTPADDING', (0, 0), (-1, -1), 0), ('RIGHTPADDING', (0, 0), (-1, -1), 0)]))]
         story.append(KeepTogether(lines + [HRFlowable(width='100%', thickness=.5, color=HexColor('#cfdcee'), spaceBefore=5, spaceAfter=7)]))
 
 story += [PageBreak(), text('出发前要办的', style(20, 30, '#1a3f9c')), rule('#1a3f9c', 4)]
@@ -72,6 +86,7 @@ for g in data['prep']:
     story.append(KeepTogether([text(g['when'], head)] + [text('□ ' + i, body) for i in g['items']]))
 story += [text('城市之间', head)] + [text(f"{m['when']}　{m['how']}　{m['route']}。{m['note']}", body) for m in data['moves']]
 story += [text('到了以后', head)] + [text('· ' + t, body) for t in data['tips']]
+story += [text('照片', head), text('来自维基共享资源，已缩小和压缩，沿用原来的授权。' + '；'.join(f"{p['name']}：{photos[p['id']]['author']}，{photos[p['id']]['license']}" for p in data['places']) + '。', small)]
 
 def footer(canvas, doc):
     canvas.setFont('Noto', 8.5); canvas.setFillColor(HexColor('#33436a'))
