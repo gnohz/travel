@@ -6,6 +6,7 @@ tmp/
 .env*
 !.env.example
 sedona-2026/public/sedona-2026-guide.pdf
+spain-2027/public/spain-2027-guide.pdf
 sedona-2026/public/data/
 
 .venv/

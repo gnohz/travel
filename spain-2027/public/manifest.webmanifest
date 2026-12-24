@@ -1,0 +1,17 @@
+{
+  "id": "/travel/spain-2027/",
+  "name": "西班牙 2027｜三城之春",
+  "short_name": "Spain 2027",
+  "description": "塞维利亚、马德里、巴塞罗那，行程与景点离线随身查看。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1a3f9c",
+  "theme_color": "#1a3f9c",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

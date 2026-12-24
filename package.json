@@ -3,16 +3,18 @@
   "private": true,
   "type": "module",
   "workspaces": [
-    "sedona-2026"
+    "sedona-2026",
+    "spain-2027"
   ],
   "scripts": {
     "dev": "npm run dev --workspace sedona-2026",
-    "typecheck": "npm run typecheck --workspace sedona-2026",
-    "test": "npm run test --workspace sedona-2026",
-    "build": "npm run build --workspace sedona-2026 && node scripts/assemble.mjs",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test --workspaces",
+    "build": "npm run build --workspaces && node scripts/assemble.mjs",
     "preview": "node scripts/serve.mjs",
     "preview:install": "node scripts/preview-service.mjs install",
     "preview:status": "node scripts/preview-service.mjs status",
-    "preview:uninstall": "node scripts/preview-service.mjs uninstall"
+    "preview:uninstall": "node scripts/preview-service.mjs uninstall",
+    "dev:spain": "npm run dev --workspace spain-2027"
   }
 }

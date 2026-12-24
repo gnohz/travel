@@ -1,0 +1,1077 @@
+{
+ "title": "西班牙三城之春",
+ "dates": "2027.3.26 — 4.4",
+ "party": "两个家庭，6 个人",
+ "updatedAt": "2026-12-23",
+ "cities": [
+  {
+   "id": "sevilla",
+   "name": "塞维利亚",
+   "native": "Sevilla",
+   "nights": 3,
+   "range": "3/27 — 3/30",
+   "line": "橙花、瓷砖和弗拉明戈",
+   "eat": [
+    "菠菜炖鹰嘴豆",
+    "伊比利亚火腿",
+    "炸小鱼",
+    "冷番茄汤"
+   ],
+   "temp": "10–23°C"
+  },
+  {
+   "id": "madrid",
+   "name": "马德里",
+   "native": "Madrid",
+   "nights": 2,
+   "range": "3/30 — 4/1",
+   "line": "王宫、名画和大街",
+   "eat": [
+    "油条蘸热巧克力",
+    "炸鱿鱼三明治",
+    "马德里炖菜",
+    "土豆蛋饼"
+   ],
+   "temp": "6–18°C"
+  },
+  {
+   "id": "barcelona",
+   "name": "巴塞罗那",
+   "native": "Barcelona",
+   "nights": 3,
+   "range": "4/1 — 4/4",
+   "line": "高迪、小巷和海",
+   "eat": [
+    "番茄面包",
+    "土豆肉丸 bomba",
+    "海鲜饭",
+    "海鲜短面 fideuà"
+   ],
+   "temp": "9–18°C"
+  }
+ ],
+ "days": [
+  {
+   "date": "2027-03-26",
+   "weekday": "周五",
+   "city": "air",
+   "title": "洛杉矶出发",
+   "line": "晚上起飞，在飞机上睡一觉",
+   "acts": [
+    {
+     "id": "fly-out",
+     "time": "傍晚",
+     "title": "到 LAX 办登机",
+     "desc": "国际航班提前 3 小时到机场。航班订好后，在这里填上时间。",
+     "notes": [
+      "护照和证件随身带，不放托运行李。",
+      "孩子的外套、零食和充电宝放手提包。"
+     ],
+     "book": true
+    },
+    {
+     "id": "sleep",
+     "time": "晚上",
+     "title": "飞往西班牙",
+     "desc": "上飞机就把表调到西班牙时间，早点睡。",
+     "notes": [],
+     "book": false
+    }
+   ]
+  },
+  {
+   "date": "2027-03-27",
+   "weekday": "周六",
+   "city": "sevilla",
+   "title": "抵达塞维利亚",
+   "line": "放下行李，闻一闻橙花",
+   "acts": [
+    {
+     "id": "arrive",
+     "time": "下午或傍晚",
+     "title": "抵达塞维利亚",
+     "desc": "从机场叫一辆能坐 6 人的大车去酒店。",
+     "notes": [
+      "老城可能因游行封路，提前问酒店在哪里下车。"
+     ],
+     "book": true
+    },
+    {
+     "id": "sc1",
+     "time": "19:30",
+     "title": "圣十字区散步和晚饭",
+     "desc": "走一小圈，吃几样 tapas，早点睡，倒时差。",
+     "notes": [
+      "当晚凌晨 2 点拨快 1 小时，手机会自动调。"
+     ],
+     "book": false,
+     "place": "santa-cruz"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "weekday": "周日",
+   "city": "sevilla",
+   "title": "复活节游行和大教堂",
+   "line": "上午看圣周最后一场游行，下午登塔",
+   "acts": [
+    {
+     "id": "proc",
+     "time": "09:30",
+     "title": "看复活节游行",
+     "desc": "在一个点看一小时左右，看完就走。",
+     "notes": [
+      "当天的时间和路线 3 月公布，到时再定站的位置。"
+     ],
+     "book": false,
+     "place": "procession"
+    },
+    {
+     "id": "l1",
+     "time": "12:30",
+     "title": "午饭和休息",
+     "desc": "避开游行路线吃饭，回酒店歇一会儿。",
+     "notes": [],
+     "book": false
+    },
+    {
+     "id": "cat",
+     "time": "15:00",
+     "title": "大教堂和钟楼",
+     "desc": "先看哥伦布墓和金色祭坛，再走坡道登塔。",
+     "notes": [],
+     "book": true,
+     "place": "catedral"
+    },
+    {
+     "id": "sc2",
+     "time": "18:30",
+     "title": "圣十字区 tapas",
+     "desc": "老店 El Rinconcillo 的招牌是菠菜炖鹰嘴豆，大教堂旁的 Las Teresas 开了一百多年。",
+     "notes": [],
+     "book": false,
+     "place": "santa-cruz"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-29",
+   "weekday": "周一",
+   "city": "sevilla",
+   "title": "王宫、划船和弗拉明戈",
+   "line": "塞维利亚最经典的一天",
+   "acts": [
+    {
+     "id": "alc",
+     "time": "09:30",
+     "title": "塞维利亚王宫",
+     "desc": "第一场进。先看宫殿，再去花园。",
+     "notes": [],
+     "book": true,
+     "place": "alcazar"
+    },
+    {
+     "id": "l2",
+     "time": "12:45",
+     "title": "午饭和午休",
+     "desc": "晚上有演出，下午一定要歇一下。",
+     "notes": [],
+     "book": false
+    },
+    {
+     "id": "pe",
+     "time": "16:00",
+     "title": "西班牙广场划船",
+     "desc": "找一找瓷砖上的巴塞罗那和马德里，再去隔壁公园。",
+     "notes": [],
+     "book": false,
+     "place": "plaza-espana"
+    },
+    {
+     "id": "fl",
+     "time": "19:30",
+     "title": "弗拉明戈",
+     "desc": "提前 20 分钟到，坐前排。演出前先吃点东西。",
+     "notes": [],
+     "book": true,
+     "place": "flamenco"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-30",
+   "weekday": "周二",
+   "city": "madrid",
+   "title": "特里亚纳 → 马德里",
+   "line": "早上过河逛市场，下午坐高铁",
+   "acts": [
+    {
+     "id": "tri",
+     "time": "09:30",
+     "title": "特里亚纳市场",
+     "desc": "过桥看瓜达尔基维尔河，买一块手绘瓷砖。",
+     "notes": [],
+     "book": false,
+     "place": "triana"
+    },
+    {
+     "id": "set",
+     "time": "11:15",
+     "title": "都市阳伞",
+     "desc": "上屋顶步道，再看一眼塞维利亚。",
+     "notes": [],
+     "book": false,
+     "place": "setas"
+    },
+    {
+     "id": "train1",
+     "time": "14:00 前后",
+     "title": "高铁去马德里",
+     "desc": "从 Santa Justa 站到 Atocha 站，约 2.5–3 小时。",
+     "notes": [
+      "提前 30–40 分钟到站，行李要过安检。",
+      "带上午饭或在站里买三明治。"
+     ],
+     "book": true
+    },
+    {
+     "id": "pm",
+     "time": "19:00",
+     "title": "马约尔广场和圣米格尔市场",
+     "desc": "到马德里的第一顿：市场里各吃各的，再去吃油条蘸巧克力。",
+     "notes": [],
+     "book": false,
+     "place": "plaza-mayor"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "weekday": "周三",
+   "city": "madrid",
+   "title": "皇宫、名画和划船",
+   "line": "正好赶上卫兵换岗",
+   "acts": [
+    {
+     "id": "pal",
+     "time": "10:00",
+     "title": "马德里皇宫",
+     "desc": "看王座厅和骑士盔甲。",
+     "notes": [],
+     "book": true,
+     "place": "palacio-real"
+    },
+    {
+     "id": "guard",
+     "time": "12:00",
+     "title": "卫兵换岗",
+     "desc": "从宫里出来，在门外看换岗，11:00–14:00 都有。",
+     "notes": [],
+     "book": false,
+     "place": "palacio-real"
+    },
+    {
+     "id": "l3",
+     "time": "12:45",
+     "title": "午饭",
+     "desc": "吃炸鱿鱼三明治或马德里炖菜。",
+     "notes": [],
+     "book": false
+    },
+    {
+     "id": "prado",
+     "time": "14:30",
+     "title": "普拉多美术馆",
+     "desc": "只挑几幅，控制在一个半小时。",
+     "notes": [],
+     "book": true,
+     "place": "prado"
+    },
+    {
+     "id": "ret",
+     "time": "16:15",
+     "title": "丽池公园划船",
+     "desc": "就在美术馆旁边。",
+     "notes": [],
+     "book": false,
+     "place": "retiro"
+    },
+    {
+     "id": "deb",
+     "time": "19:45",
+     "title": "德波神庙看日落",
+     "desc": "日落约 20:35。看完沿格兰大道走回去。",
+     "notes": [],
+     "book": false,
+     "place": "debod"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-01",
+   "weekday": "周四",
+   "city": "barcelona",
+   "title": "格兰大道 → 巴塞罗那",
+   "line": "再走一段马德里，晚上到海边的城市",
+   "acts": [
+    {
+     "id": "gv",
+     "time": "09:30",
+     "title": "格兰大道和西贝莱斯广场",
+     "desc": "白天再看一遍这条街，顺路买伴手礼。",
+     "notes": [],
+     "book": false,
+     "place": "gran-via"
+    },
+    {
+     "id": "rs",
+     "time": "11:15",
+     "title": "《格尔尼卡》",
+     "desc": "在火车站对面，看一小时就去坐车。",
+     "notes": [
+      "想轻松一点，可以不去，在酒店多歇会儿。"
+     ],
+     "book": false,
+     "place": "reina-sofia"
+    },
+    {
+     "id": "train2",
+     "time": "14:00 前后",
+     "title": "高铁去巴塞罗那",
+     "desc": "从 Atocha 站到 Sants 站，约 2.5–3 小时。",
+     "notes": [
+      "提前 30–40 分钟到站，行李要过安检。"
+     ],
+     "book": true
+    },
+    {
+     "id": "got",
+     "time": "19:00",
+     "title": "哥特区散步和晚饭",
+     "desc": "走大教堂前的小巷，吃番茄面包和土豆肉丸。",
+     "notes": [],
+     "book": false,
+     "place": "gotic"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-02",
+   "weekday": "周五",
+   "city": "barcelona",
+   "title": "高迪的一天",
+   "line": "早上看房子，下午看光",
+   "acts": [
+    {
+     "id": "bat",
+     "time": "09:00",
+     "title": "巴特罗之家",
+     "desc": "第一批进，人最少。",
+     "notes": [],
+     "book": true,
+     "place": "batllo"
+    },
+    {
+     "id": "pg",
+     "time": "10:45",
+     "title": "格拉西亚大道",
+     "desc": "走过去看米拉之家的外墙，逛街，吃午饭。",
+     "notes": [],
+     "book": false
+    },
+    {
+     "id": "rest",
+     "time": "13:30",
+     "title": "回酒店休息",
+     "desc": "给下午留体力。",
+     "notes": [],
+     "book": false
+    },
+    {
+     "id": "sag",
+     "time": "16:00",
+     "title": "圣家堂",
+     "desc": "下午的阳光从橙红色那边照进来。登塔也在这一场。",
+     "notes": [
+      "提前 30 分钟到附近，隔着水池拍全景。"
+     ],
+     "book": true,
+     "place": "sagrada"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-03",
+   "weekday": "周六",
+   "city": "barcelona",
+   "title": "最后一整天",
+   "line": "两种玩法，选一种",
+   "acts": [
+    {
+     "id": "gue",
+     "time": "09:30",
+     "title": "桂尔公园",
+     "desc": "第一批进，和蜥蜴合影。",
+     "notes": [],
+     "book": true,
+     "place": "guell",
+     "option": "A"
+    },
+    {
+     "id": "boq",
+     "time": "12:15",
+     "title": "波盖利亚市场午饭",
+     "desc": "果汁、火腿、海鲜，边走边吃。",
+     "notes": [],
+     "book": false,
+     "place": "boqueria",
+     "option": "A"
+    },
+    {
+     "id": "bea",
+     "time": "15:00",
+     "title": "巴塞罗内塔海边",
+     "desc": "玩沙、踩水、散步。",
+     "notes": [],
+     "book": false,
+     "place": "barceloneta",
+     "option": "A"
+    },
+    {
+     "id": "gir",
+     "time": "09:00",
+     "title": "坐火车去赫罗纳",
+     "desc": "约 40 分钟。上午走城墙，中午在河边吃饭，下午逛犹太老区。",
+     "notes": [
+      "选这个，就要把桂尔公园挪到周五中午，或者不去。"
+     ],
+     "book": true,
+     "place": "girona",
+     "option": "B"
+    },
+    {
+     "id": "gir2",
+     "time": "17:00",
+     "title": "回到巴塞罗那",
+     "desc": "回酒店收行李。",
+     "notes": [],
+     "book": false,
+     "option": "B"
+    },
+    {
+     "id": "din",
+     "time": "19:00",
+     "title": "最后一顿：海鲜饭",
+     "desc": "提前订位，6 个人。",
+     "notes": [],
+     "book": true,
+     "place": "barceloneta"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-04",
+   "weekday": "周日",
+   "city": "air",
+   "title": "回洛杉矶",
+   "line": "同一天到家",
+   "acts": [
+    {
+     "id": "fly-home",
+     "time": "上午",
+     "title": "去巴塞罗那机场",
+     "desc": "国际航班提前 3 小时到。航班订好后，在这里填上时间。",
+     "notes": [
+      "购物退税要在托运行李前办。"
+     ],
+     "book": true
+    },
+    {
+     "id": "home",
+     "time": "当天",
+     "title": "回到洛杉矶",
+     "desc": "往西飞，出发和到达是同一天。",
+     "notes": [],
+     "book": false
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "alcazar",
+   "city": "sevilla",
+   "name": "塞维利亚王宫",
+   "native": "Real Alcázar",
+   "kind": "sight",
+   "tier": 1,
+   "what": "基督教国王请摩尔工匠修的宫殿，王室来访时仍在使用。",
+   "why": "满墙瓷砖和雕花，倒影水池，金色穹顶的大使厅。《权力的游戏》里的多恩王宫就在这里取景。",
+   "kids": "花园很大，有孔雀、喷泉和树篱迷宫，看完宫殿可以放开跑。",
+   "duration": "2.5–3 小时",
+   "hours": "3 月 9:30–17:00；4 月起到 19:00。耶稣受难日（3/26）关门。",
+   "price": "大人 €15.50；13 岁以下免费，也要领票。",
+   "tips": [
+    "订最早一场，人少，也凉快。",
+    "门票实名，带护照。"
+   ],
+   "query": "Real Alcázar, Sevilla",
+   "url": "https://www.alcazarsevilla.org/",
+   "book": "提前 1 个月左右"
+  },
+  {
+   "id": "catedral",
+   "city": "sevilla",
+   "name": "大教堂和希拉尔达钟楼",
+   "native": "Catedral de Sevilla y Giralda",
+   "kind": "sight",
+   "tier": 1,
+   "what": "世界上最大的哥特式教堂之一，钟楼原来是清真寺的宣礼塔。",
+   "why": "四个国王雕像抬着哥伦布的棺，还有巨大的金色祭坛和橘子树庭院。塔顶能看到整个老城。",
+   "kids": "登塔走 35 段坡道，只有最后一小段台阶。让孩子一路数坡道。",
+   "duration": "1.5–2 小时",
+   "hours": "周一至周六 11:00–19:00；周日 14:30–19:00。",
+   "price": "网上 €13，现场 €14，含钟楼和萨尔瓦多教堂；13 岁以下免费。",
+   "tips": [
+    "复活节当天只在下午开放参观。"
+   ],
+   "query": "Catedral de Sevilla y Giralda, Sevilla",
+   "url": "https://www.catedraldesevilla.es/en/",
+   "book": "提前约 1 周"
+  },
+  {
+   "id": "plaza-espana",
+   "city": "sevilla",
+   "name": "西班牙广场",
+   "native": "Plaza de España",
+   "kind": "sight",
+   "tier": 1,
+   "what": "为 1929 年博览会修建。",
+   "why": "半圆形的大广场，有运河和拱桥。墙边每一格彩色瓷砖代表西班牙一个省。《星球大战前传 2》也在这里拍过。",
+   "kids": "在运河里划船，再去隔壁的玛丽亚路易莎公园。",
+   "duration": "1.5–2 小时",
+   "hours": "上午 10 点前和傍晚人少，光线也好。",
+   "price": "划船约 €6 一条，35 分钟，最多 4 人。",
+   "tips": [
+    "6 个人要两条船。",
+    "带一点零钱。"
+   ],
+   "query": "Plaza de España, Sevilla"
+  },
+  {
+   "id": "flamenco",
+   "city": "sevilla",
+   "name": "弗拉明戈小剧场",
+   "native": "Casa de la Memoria",
+   "kind": "show",
+   "tier": 1,
+   "what": "塞维利亚是弗拉明戈的重镇。",
+   "why": "小剧场离舞台很近，吉他、歌声、踏脚声都是现场的。",
+   "kids": "6 岁以上适合看。早场不耽误睡觉。",
+   "duration": "1 小时",
+   "hours": "常规场次 18:00、19:30。",
+   "price": "大人 €24；6–11 岁 €15。",
+   "tips": [
+    "不对号入座的场次要早到，坐前排。",
+    "备选：弗拉明戈博物馆，17:00、19:00、20:45，大人 €29，6–12 岁 €15。"
+   ],
+   "query": "Casa de la Memoria, Sevilla",
+   "url": "https://casadelamemoria.es/informacion/",
+   "book": "提前 2–3 周"
+  },
+  {
+   "id": "santa-cruz",
+   "city": "sevilla",
+   "name": "圣十字区",
+   "native": "Barrio Santa Cruz",
+   "kind": "walk",
+   "tier": 1,
+   "what": "以前的犹太区，就在王宫旁边。",
+   "why": "白墙窄巷、花盆和小广场，到处是 tapas 小店。三四月橙花开，整条街都是香的。",
+   "kids": "没有车，可以慢慢走，找最窄的一条巷子。",
+   "duration": "1–2 小时",
+   "hours": "全天，傍晚最好。",
+   "price": "免费",
+   "tips": [
+    "石板路，穿好走的鞋。"
+   ],
+   "query": "Barrio Santa Cruz, Sevilla"
+  },
+  {
+   "id": "procession",
+   "city": "sevilla",
+   "name": "复活节游行",
+   "native": "Hermandad de la Resurrección",
+   "kind": "show",
+   "tier": 1,
+   "what": "",
+   "why": "圣周的最后一场游行：花车、乐队和点着蜡烛的队伍，一年只有这一天。",
+   "kids": "选一个点站着看，不来回穿老城。",
+   "duration": "1–1.5 小时",
+   "hours": "3 月 28 日上午。具体时间和路线在 3 月公布。",
+   "price": "免费",
+   "tips": [
+    "沿线会封路，出租车进不去。",
+    "带水和零食。"
+   ],
+   "query": "Hermandad de la Resurrección, Sevilla"
+  },
+  {
+   "id": "triana",
+   "city": "sevilla",
+   "name": "特里亚纳区",
+   "native": "Mercado de Triana",
+   "kind": "walk",
+   "tier": 2,
+   "what": "",
+   "why": "河对岸的陶瓷和弗拉明戈老街区，比老城更像本地人的生活。",
+   "kids": "市场里点一杯橙汁，看卖鱼和卖火腿的摊子。",
+   "duration": "1.5 小时",
+   "hours": "市场上午最热闹。",
+   "price": "免费",
+   "tips": [
+    "想买手绘瓷砖，这里比老城合适。"
+   ],
+   "query": "Mercado de Triana, Sevilla"
+  },
+  {
+   "id": "setas",
+   "city": "sevilla",
+   "name": "都市阳伞",
+   "native": "Setas de Sevilla",
+   "kind": "sight",
+   "tier": 2,
+   "what": "",
+   "why": "巨大的木结构“蘑菇”，屋顶步道能看整个老城。",
+   "kids": "像走在蘑菇顶上。",
+   "duration": "1 小时",
+   "hours": "9:30 到午夜前后。",
+   "price": "€16 起",
+   "tips": [
+    "天黑后有灯光秀。"
+   ],
+   "query": "Setas de Sevilla, Sevilla",
+   "url": "https://setasdesevilla.com/en/"
+  },
+  {
+   "id": "palacio-real",
+   "city": "madrid",
+   "name": "马德里皇宫",
+   "native": "Palacio Real de Madrid",
+   "kind": "sight",
+   "tier": 1,
+   "what": "西欧最大的王宫，有三千多个房间。",
+   "why": "王座厅、挂满水晶灯的宴会厅，还有整套斯特拉迪瓦里名琴。",
+   "kids": "皇家兵器馆有骑士和战马的全套盔甲。",
+   "duration": "2 小时",
+   "hours": "3 月周一至周六 10:00–18:00，周日到 16:00；4 月起平日到 19:00。",
+   "price": "大人 €18；5–16 岁优惠票 €9。",
+   "tips": [
+    "每周三、周六 11:00–14:00 有卫兵换岗，在宫门外免费看。",
+    "买票时确认兵器馆是否开放，也看清优惠票的条件。"
+   ],
+   "query": "Palacio Real de Madrid, Madrid",
+   "url": "https://tickets.patrimonionacional.es/en/tickets/palacio-real-de-madrid",
+   "book": "提前 2–3 周"
+  },
+  {
+   "id": "prado",
+   "city": "madrid",
+   "name": "普拉多美术馆",
+   "native": "Museo del Prado",
+   "kind": "museum",
+   "tier": 1,
+   "what": "世界顶级的古典绘画馆。",
+   "why": "挑几幅看就好：委拉斯开兹《宫娥》、戈雅《1808 年 5 月 3 日》、博斯《人间乐园》。",
+   "kids": "《人间乐园》里全是怪物和奇怪的动物，让孩子比赛找。",
+   "duration": "1.5 小时",
+   "hours": "周一至周六 10:00–20:00；周日 10:00–19:00。",
+   "price": "大人 €15；18 岁以下免费。",
+   "tips": [
+    "大包要寄存。",
+    "晚上有免费时段，但要排队。"
+   ],
+   "query": "Museo del Prado, Madrid",
+   "url": "https://www.museodelprado.es/en",
+   "book": "提前约 1 周"
+  },
+  {
+   "id": "retiro",
+   "city": "madrid",
+   "name": "丽池公园",
+   "native": "Estanque Grande de El Retiro",
+   "kind": "park",
+   "tier": 1,
+   "what": "",
+   "why": "以前的王家花园。大湖上划船，湖边有街头艺人和小吃。",
+   "kids": "看完美术馆，正好来这里放风。",
+   "duration": "1.5–2 小时",
+   "hours": "划船 10:00–14:00；15:15 到傍晚。",
+   "price": "公园免费；船平日 €6、周末 €8，45 分钟，最多 4 人。",
+   "tips": [
+    "6 个人要两条船。",
+    "玻璃宫正在维修，暂不开放。"
+   ],
+   "query": "Estanque Grande de El Retiro, Madrid"
+  },
+  {
+   "id": "plaza-mayor",
+   "city": "madrid",
+   "name": "马约尔广场和圣米格尔市场",
+   "native": "Mercado de San Miguel",
+   "kind": "food",
+   "tier": 1,
+   "what": "",
+   "why": "红色回廊的大广场，旁边是玻璃和铁架的美食市场，一样点一点，各吃各的。",
+   "kids": "吃完去 San Ginés，油条蘸热巧克力。",
+   "duration": "2 小时",
+   "hours": "市场 10:00–24:00；周五、周六到凌晨 1 点。",
+   "price": "广场免费",
+   "tips": [
+    "市场里人多，包背在前面。"
+   ],
+   "query": "Mercado de San Miguel, Madrid",
+   "url": "https://mercadodesanmiguel.es/en/"
+  },
+  {
+   "id": "gran-via",
+   "city": "madrid",
+   "name": "格兰大道和西贝莱斯广场",
+   "native": "Plaza de Cibeles",
+   "kind": "walk",
+   "tier": 1,
+   "what": "",
+   "why": "马德里最气派的一条街，两边都是二十世纪初的漂亮大楼。",
+   "kids": "数楼顶的雕像。",
+   "duration": "1.5 小时",
+   "hours": "全天",
+   "price": "免费",
+   "tips": [],
+   "query": "Plaza de Cibeles, Madrid"
+  },
+  {
+   "id": "debod",
+   "city": "madrid",
+   "name": "德波神庙日落",
+   "native": "Templo de Debod",
+   "kind": "sight",
+   "tier": 1,
+   "what": "",
+   "why": "一座从埃及整座搬来的古神庙，是马德里看日落的热门地点。",
+   "kids": "两千多年前的真神庙，就立在公园里。",
+   "duration": "1 小时",
+   "hours": "3 月底日落约 20:35，提前半小时到。",
+   "price": "外面免费看",
+   "tips": [],
+   "query": "Templo de Debod, Madrid"
+  },
+  {
+   "id": "reina-sofia",
+   "city": "madrid",
+   "name": "索菲亚王后美术馆",
+   "native": "Museo Reina Sofía",
+   "kind": "museum",
+   "tier": 2,
+   "what": "",
+   "why": "看毕加索的《格尔尼卡》，一整面墙那么大。",
+   "kids": "只看这一幅也值得。",
+   "duration": "1 小时",
+   "hours": "周二关门。",
+   "price": "大人 €12",
+   "tips": [
+    "就在阿托查火车站对面，适合上火车前去。"
+   ],
+   "query": "Museo Reina Sofía, Madrid",
+   "url": "https://www.museoreinasofia.es/en/visit"
+  },
+  {
+   "id": "bernabeu",
+   "city": "madrid",
+   "name": "伯纳乌球场",
+   "native": "Estadio Santiago Bernabéu",
+   "kind": "sight",
+   "tier": 2,
+   "what": "",
+   "why": "皇家马德里的主场，能看奖杯馆和球场全景。",
+   "kids": "喜欢足球的孩子会最记得这里。",
+   "duration": "1.5–2 小时",
+   "hours": "平时约 9:30–19:00；比赛日前后有限制。",
+   "price": "以官网当天价格为准",
+   "tips": [
+    "订票前先看有没有比赛。"
+   ],
+   "query": "Estadio Santiago Bernabéu, Madrid",
+   "url": "https://www.realmadrid.com/en-US/tour-bernabeu"
+  },
+  {
+   "id": "sagrada",
+   "city": "barcelona",
+   "name": "圣家堂",
+   "native": "Sagrada Família",
+   "kind": "sight",
+   "tier": 1,
+   "what": "高迪的代表作，1882 年开工。中央的耶稣塔高 172.5 米，2026 年落成。",
+   "why": "柱子像一片石头森林。彩色玻璃一边蓝绿，一边橙红，太阳一照，整个大厅都会变色。",
+   "kids": "满 6 岁可以登塔，由大人陪着：坐电梯上，走楼梯下。",
+   "duration": "2 小时",
+   "hours": "4 月周一至周五 9:00–20:00；周六到 18:00；周日 10:30–20:00。",
+   "price": "大人 €26，含塔 €36；11 岁以下免费。",
+   "tips": [
+    "选下午 4 点前后，光线最好。",
+    "严格按时入场，至少早到 15 分钟。",
+    "短裤和裙子到大腿中部以下，里面不戴帽子。"
+   ],
+   "query": "Basílica de la Sagrada Família, Barcelona",
+   "url": "https://sagradafamilia.org/en/prices",
+   "book": "至少提前 1 个月"
+  },
+  {
+   "id": "batllo",
+   "city": "barcelona",
+   "name": "巴特罗之家",
+   "native": "Casa Batlló",
+   "kind": "sight",
+   "tier": 1,
+   "what": "高迪改建的住宅。",
+   "why": "阳台像面具，屋顶像龙背，楼梯像脊椎骨，里面几乎没有直线。",
+   "kids": "天井像海底，还有增强现实导览，是高迪作品里最适合孩子的。",
+   "duration": "1.5 小时",
+   "hours": "9:00 开门，普通票最后 18:15 入场。",
+   "price": "大人 €29 起；12 岁以下免费。",
+   "tips": [
+    "越早买越便宜。"
+   ],
+   "query": "Casa Batlló, Barcelona",
+   "url": "https://www.casabatllo.es/en/online-tickets/",
+   "book": "提前 1 个月左右"
+  },
+  {
+   "id": "guell",
+   "city": "barcelona",
+   "name": "桂尔公园",
+   "native": "Park Güell",
+   "kind": "park",
+   "tier": 1,
+   "what": "高迪设计的山坡公园。",
+   "why": "彩色马赛克蜥蜴、姜饼屋一样的门房、波浪长椅，露台上能看到城市和海。",
+   "kids": "像一座游乐场。",
+   "duration": "1.5–2 小时",
+   "hours": "首批 9:30 入场。",
+   "price": "大人 €18；7–12 岁 €13.50；6 岁以下免费，也要领票。",
+   "tips": [
+    "在山坡上，打车上去，走路下来。"
+   ],
+   "query": "Park Güell, Barcelona",
+   "url": "https://parkguell.barcelona/en/planning-your-visit/prices-and-times",
+   "book": "提前 2–4 周"
+  },
+  {
+   "id": "gotic",
+   "city": "barcelona",
+   "name": "哥特区",
+   "native": "Barri Gòtic",
+   "kind": "walk",
+   "tier": 1,
+   "what": "",
+   "why": "中世纪窄巷、罗马城墙，还有突然冒出来的小广场。",
+   "kids": "大教堂的院子里养着 13 只白鹅。",
+   "duration": "2 小时",
+   "hours": "全天。大教堂参观平日 9:30–18:30。",
+   "price": "街区免费；大教堂 €16。",
+   "tips": [
+    "这一带小偷最多，手机不放后兜。"
+   ],
+   "query": "Barri Gòtic, Barcelona"
+  },
+  {
+   "id": "boqueria",
+   "city": "barcelona",
+   "name": "波盖利亚市场",
+   "native": "Mercat de la Boqueria",
+   "kind": "food",
+   "tier": 1,
+   "what": "",
+   "why": "鲜榨果汁、火腿、海鲜，边走边吃。",
+   "kids": "每人选一杯不同颜色的果汁。",
+   "duration": "1 小时",
+   "hours": "周一至周六 8:00–20:30；周日关门。",
+   "price": "免费进",
+   "tips": [
+    "上午人少，靠里面的摊子更实惠。"
+   ],
+   "query": "Mercat de la Boqueria, Barcelona"
+  },
+  {
+   "id": "barceloneta",
+   "city": "barcelona",
+   "name": "巴塞罗内塔海滩",
+   "native": "Platja de la Barceloneta",
+   "kind": "park",
+   "tier": 1,
+   "what": "",
+   "why": "市区里就有沙滩，旁边一排海鲜饭餐厅。",
+   "kids": "玩沙、踩水。4 月初水还凉，不适合游泳。",
+   "duration": "1.5–2 小时",
+   "hours": "全天",
+   "price": "免费",
+   "tips": [],
+   "query": "Platja de la Barceloneta, Barcelona"
+  },
+  {
+   "id": "palau",
+   "city": "barcelona",
+   "name": "加泰罗尼亚音乐宫",
+   "native": "Palau de la Música Catalana",
+   "kind": "sight",
+   "tier": 2,
+   "what": "",
+   "why": "屋顶是一整片向下垂的彩色玻璃，像倒挂的太阳。",
+   "kids": "导览只有约 50 分钟。",
+   "duration": "50 分钟",
+   "hours": "参观 9:00–15:30。",
+   "price": "导览 €24；10 岁以下免费。",
+   "tips": [],
+   "query": "Palau de la Música Catalana, Barcelona",
+   "url": "https://www.palaumusica.cat/en/visits"
+  },
+  {
+   "id": "girona",
+   "city": "barcelona",
+   "name": "赫罗纳",
+   "native": "Girona",
+   "kind": "trip",
+   "tier": 2,
+   "what": "最有小镇感觉的一日游。",
+   "why": "从巴塞罗那坐高铁约 40 分钟。中世纪城墙可以走一圈，还有犹太老区和河边的彩色房子。",
+   "kids": "在城墙上当守城的士兵。大教堂有 90 级台阶。",
+   "duration": "一整天",
+   "hours": "白天",
+   "price": "火车票提前买",
+   "tips": [
+    "石板路多，穿运动鞋。"
+   ],
+   "query": "Girona, Catalunya",
+   "book": "提前 2–4 周"
+  },
+  {
+   "id": "picasso",
+   "city": "barcelona",
+   "name": "毕加索博物馆",
+   "native": "Museu Picasso",
+   "kind": "museum",
+   "tier": 2,
+   "what": "",
+   "why": "看毕加索小时候和年轻时画的画，才知道他有多会画。",
+   "kids": "他十几岁时的画就很像大人画的。",
+   "duration": "1–1.5 小时",
+   "hours": "周二至周日 10:00–19:00；周一关门。",
+   "price": "网上 €14；18 岁以下免费。",
+   "tips": [],
+   "query": "Museu Picasso, Barcelona",
+   "url": "https://museupicassobcn.cat/en"
+  }
+ ],
+ "moves": [
+  {
+   "when": "3/26 晚",
+   "how": "飞机",
+   "route": "洛杉矶 → 塞维利亚",
+   "note": "一般要在马德里或欧洲其他城市转机"
+  },
+  {
+   "when": "3/30 下午",
+   "how": "高铁",
+   "route": "塞维利亚 → 马德里",
+   "note": "约 2.5–3 小时，Santa Justa → Atocha"
+  },
+  {
+   "when": "4/1 下午",
+   "how": "高铁",
+   "route": "马德里 → 巴塞罗那",
+   "note": "约 2.5–3 小时，Atocha → Sants"
+  },
+  {
+   "when": "4/4",
+   "how": "飞机",
+   "route": "巴塞罗那 → 洛杉矶",
+   "note": "当天到家"
+  }
+ ],
+ "prep": [
+  {
+   "when": "这周就办",
+   "items": [
+    "需要签证的人，约西班牙签证中心的号，本人到场",
+    "查每个人的护照：至少有效到 2027 年 7 月 5 日，10 年内签发，有两页空白",
+    "孩子的美国护照只有 5 年有效期，过期要父母双方带孩子本人去办",
+    "比较机票，选能退的，或者先占位",
+    "订能免费取消的酒店"
+   ]
+  },
+  {
+   "when": "1 月",
+   "items": [
+    "递交签证材料，护照会留在签证中心",
+    "买旅行医疗保险：申根区有效，保额至少 3 万欧元",
+    "确认每个人的请假和出发时间",
+    "订圣家堂，选 4/2 下午 4 点",
+    "订塞维利亚王宫，选 3/29 第一场"
+   ]
+  },
+  {
+   "when": "2 月",
+   "items": [
+    "签证下来后，确定机票和酒店",
+    "买两段高铁票，6 个人坐一起",
+    "订巴特罗之家和桂尔公园",
+    "订马德里皇宫",
+    "订弗拉明戈早场"
+   ]
+  },
+  {
+   "when": "3 月上旬",
+   "items": [
+    "订大教堂和普拉多",
+    "订机场接送的大车",
+    "订最后一晚的海鲜饭",
+    "查复活节游行的时间和路线",
+    "买手机流量或 eSIM",
+    "换少量欧元，准备没有境外手续费的信用卡"
+   ]
+  },
+  {
+   "when": "出发前几天",
+   "items": [
+    "护照、签证、保险单，每人存一份照片",
+    "孩子的出生证复印件",
+    "欧洲两圆脚转换插头",
+    "常用药、创可贴、防晒",
+    "薄外套和好走的鞋",
+    "斜挎包，放贵重东西",
+    "两个孩子的零食和飞机上的消遣"
+   ]
+  }
+ ],
+ "tips": [
+  "晚饭 20:00 以后才热闹。带孩子可以 19:00 去吃 tapas。",
+  "很多小店下午 2–5 点休息，周日关门。",
+  "地铁和热闹街道防小偷：包背前面，手机不放后兜。",
+  "孩子免费的景点，多半也要领一张 €0 的票。",
+  "6 个人叫车要叫大车，普通出租车只坐 4 人。"
+ ],
+ "help": [
+  {
+   "name": "欧盟紧急电话",
+   "value": "112"
+  },
+  {
+   "name": "电压和插头",
+   "value": "230V，两圆脚"
+  },
+  {
+   "name": "时间",
+   "value": "比洛杉矶快 9 小时"
+  }
+ ]
+}

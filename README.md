@@ -5,9 +5,10 @@
 ```text
 travel/
 ├── sedona-2026/           # 独立 Vite / React / TypeScript 应用及行程数据
+├── spain-2027/            # 西班牙三城，同样独立，说明见其 README
 ├── scripts/              # 总站组装与本地构建预览
 ├── .github/workflows/    # 一个统一的 GitHub Pages 部署任务
-└── dist/                 # 构建输出：总站首页 + sedona-2026/
+└── dist/                 # 构建输出：总站首页 + 每次旅行的子目录
 ```
 
 GitHub Pages 保留仓库路径前缀 `/travel/`，每次旅行使用独立子目录。
@@ -18,6 +19,7 @@ GitHub Pages 保留仓库路径前缀 `/travel/`，每次旅行使用独立子�
 
 - Travel 总入口：`https://gnohz.github.io/travel/`
 - Sedona 指南：`https://gnohz.github.io/travel/sedona-2026/`
+- 西班牙指南：`https://gnohz.github.io/travel/spain-2027/`
 
 本地 Tailscale 预览继续保留。内网地址与运维记录仅存于未跟踪的 `.local/preview-access.md`；也可运行 `tailscale serve status` 查看当前转发。
 
@@ -41,7 +43,8 @@ GitHub Pages 保留仓库路径前缀 `/travel/`，每次旅行使用独立子�
 npm ci
 python3 -m venv .venv
 .venv/bin/python3 -m pip install -r sedona-2026/requirements.txt
-npm run dev
+npm run dev          # Sedona
+npm run dev:spain    # 西班牙
 ```
 
 开发地址按 Vite 输出打开，包含 `/travel/sedona-2026/`。开发模式不注册 Service Worker。
