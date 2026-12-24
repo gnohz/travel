@@ -14,6 +14,11 @@ export function dayFor(days: Day[], id: string | undefined, now = new Date()) {
 export function visibleActs(day: Day, option: Option): Act[] {
   return day.acts.filter(a => !a.option || a.option === option);
 }
+/** Activities that show a photo: a place is pictured only the first time it comes up in the trip. */
+export function pictured(days: Day[], day: Day, option: Option): Set<string> {
+  const seen = new Set(days.slice(0, days.findIndex(d => d.date === day.date)).flatMap(d => d.acts.flatMap(a => a.place ? [a.place] : [])));
+  return new Set(visibleActs(day, option).filter(a => a.place && !seen.has(a.place) && seen.add(a.place)).map(a => a.id));
+}
 export function hasOptions(day: Day) { return day.acts.some(a => a.option); }
 export function shortDate(date: string) { return `${Number(date.slice(5, 7))}/${Number(date.slice(8))}`; }
 export function mapLinks(query: string) {

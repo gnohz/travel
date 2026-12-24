@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import raw from '../data/travel.json' with { type: 'json' };
 import type { TravelData } from '../data/types';
-import { dayFor, daysUntil, mapLinks, spainDate, visibleActs } from './trip';
+import { dayFor, daysUntil, mapLinks, spainDate, visibleActs, pictured } from './trip';
 const data = raw as TravelData;
 
 test('days run in order from departure to return with matching weekdays', () => {
@@ -51,4 +51,12 @@ test('dates follow the calendar in Spain', () => {
 });
 test('map links encode the place name', () => {
   assert.equal(new URL(mapLinks('Park Güell, Barcelona').google).searchParams.get('query'), 'Park Güell, Barcelona');
+});
+test('each photo appears once in the itinerary', () => {
+  for (const option of ['A', 'B'] as const) {
+    const shown = data.days.flatMap(d => { const ids = pictured(data.days, d, option); return visibleActs(d, option).filter(a => ids.has(a.id)).map(a => a.place); });
+    assert.equal(new Set(shown).size, shown.length);
+    const visited = new Set(data.days.flatMap(d => visibleActs(d, option).flatMap(a => a.place ? [a.place] : [])));
+    assert.equal(shown.length, visited.size);
+  }
 });

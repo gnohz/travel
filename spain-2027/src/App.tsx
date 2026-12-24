@@ -4,7 +4,7 @@ import raw from './data/travel.json';
 import rawPhotos from './data/photos.json';
 import type { CityId, Day, Kind, Photo, Place, TravelData } from './data/types';
 import { palette, Scene } from './components/Art';
-import { dayFor, daysUntil, hasOptions, mapLinks, shortDate, visibleActs, type Option } from './services/trip';
+import { dayFor, daysUntil, hasOptions, mapLinks, pictured, shortDate, visibleActs, type Option } from './services/trip';
 import { readLocal, writeLocal } from './services/storage';
 import { applyUpdate, checkForUpdate, startOffline, subscribeOffline, type OfflineState } from './services/offline';
 
@@ -55,6 +55,7 @@ function DayPage({ day }: { day: Day }) {
   const [option, setOption] = useState<Option>(() => readLocal<Option>('last-day', 'A'));
   const choose = (o: Option) => { setOption(o); writeLocal('last-day', o); };
   useEffect(() => { const el = document.querySelector<HTMLElement>('.days [aria-current]'); if (el?.parentElement) el.parentElement.scrollLeft = el.offsetLeft - el.parentElement.offsetLeft - (el.parentElement.clientWidth - el.clientWidth) / 2; }, [day]);
+  const shown = pictured(data.days, day, option);
   const index = data.days.indexOf(day);
   const next = data.days[index + 1];
   return <div style={tone(day.city)}>
@@ -62,7 +63,7 @@ function DayPage({ day }: { day: Day }) {
     <header className="day-head wrap"><div><p className="where">{cityName(day.city)}，第 {index + 1} 天</p><h1>{day.title}</h1><p>{day.line}</p></div><span className="arch"><Scene city={day.city} /></span></header>
     <div className="wrap narrow">
       {hasOptions(day) && <div className="choice" role="group" aria-label="选择这一天的玩法"><button aria-pressed={option === 'A'} onClick={() => choose('A')}><strong>留在巴塞罗那</strong><span>桂尔公园、市场、海边</span></button><button aria-pressed={option === 'B'} onClick={() => choose('B')}><strong>去小镇赫罗纳</strong><span>城墙、老街、河边</span></button></div>}
-      <ol className="acts">{visibleActs(day, option).map(a => { const p = placeOf(a.place); return <li key={a.id}><time>{a.time}</time><div>{p && <a className="act-photo" href={`#/place/${p.id}`} tabIndex={-1} aria-hidden="true"><Picture id={p.id} /></a>}<h3>{a.title}</h3><p>{a.desc}</p>{a.notes.map(n => <p className="note" key={n}>{n}</p>)}<div className="act-foot">{a.book && <span className="tag"><Ticket size={14} />要提前订</span>}{p && <a href={`#/place/${p.id}`} aria-label={`${p.name}的介绍`}>看介绍和地图 <ArrowRight size={14} /></a>}</div></div></li>; })}</ol>
+      <ol className="acts">{visibleActs(day, option).map(a => { const p = placeOf(a.place); return <li key={a.id}><time>{a.time}</time><div>{p && shown.has(a.id) && <a className="act-photo" href={`#/place/${p.id}`} tabIndex={-1} aria-hidden="true"><Picture id={p.id} /></a>}<h3>{a.title}</h3><p>{a.desc}</p>{a.notes.map(n => <p className="note" key={n}>{n}</p>)}<div className="act-foot">{a.book && <span className="tag"><Ticket size={14} />要提前订</span>}{p && <a href={`#/place/${p.id}`} aria-label={`${p.name}的介绍`}>看介绍和地图 <ArrowRight size={14} /></a>}</div></div></li>; })}</ol>
       {next && <a className="next" style={tone(next.city)} href={`#/day/${next.date}`}><span>明天 {shortDate(next.date)}</span><strong>{next.title}</strong><ArrowRight size={20} /></a>}
     </div>
   </div>;
