@@ -18,6 +18,7 @@ rl_config.invariant = 1
 rl_config.useA85 = 0
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / 'src/data/travel.json').read_text(encoding='utf-8'))
+visa = json.loads((ROOT / 'src/data/visa.json').read_text(encoding='utf-8'))
 photos = json.loads((ROOT / 'src/data/photos.json').read_text(encoding='utf-8'))
 places = {p['id']: p for p in data['places']}
 colors = {'sevilla': '#1a3f9c', 'madrid': '#a3134f', 'barcelona': '#00757c', 'air': '#10224a'}
@@ -86,7 +87,19 @@ for g in data['prep']:
     story.append(KeepTogether([text(g['when'], head)] + [text('□ ' + i, body) for i in g['items']]))
 story += [text('城市之间', head)] + [text(f"{m['when']}　{m['how']}　{m['route']}。{m['note']}", body) for m in data['moves']]
 story += [text('到了以后', head)] + [text('· ' + t, body) for t in data['tips']]
-story += [text('照片', head), text('来自维基共享资源，已缩小和压缩，沿用原来的授权。' + '；'.join(f"{p['name']}：{photos[p['id']]['author']}，{photos[p['id']]['license']}" for p in data['places']) + '。', small)]
+story += [PageBreak(), text('西班牙签证怎么办', style(20, 30, '#1a3f9c')), text(visa['lead'], body), rule('#1a3f9c', 4)]
+story += [text(f"{f['name']}：{f['value']}", body) for f in visa['facts']]
+gap = style(12.5, 19, '#10224a', spaceBefore=10)
+story += [text(visa['checklistTitle'], gap)] + [text('□ ' + i['name'] + ('。' + i['detail'] if i['detail'] else ''), body) for i in visa['checklist']]
+for s in visa['sections']:
+    story.append(KeepTogether([text(s['title'], gap)] + [text('· ' + i, body) for i in s['items']]))
+for l in visa['letters']:
+    story.append(KeepTogether([text('样本：' + l['title'], gap)] + [text(p, small) if p else text(' ', style(5, 7)) for p in l['text'].split('\n')]))
+story += [text(visa['officialTitle'], gap)] + [link(o['name'], o['url'], '#1a3f9c') for o in visa['official']]
+for n, g in enumerate(visa['posts']):
+    top = [text(visa['postsTitle'], gap), text(visa['postsNote'], small)] if n == 0 else []
+    story.append(KeepTogether(top + [text(g['group'], head)] + [link(f"{p['title']}（{p['date']}）", p['url'], '#1a3f9c') for p in g['items']]))
+story += [PageBreak(), text('照片', head), text('来自维基共享资源，已缩小和压缩，沿用原来的授权。' + '；'.join(f"{p['name']}：{photos[p['id']]['author']}，{photos[p['id']]['license']}" for p in data['places']) + '。', small)]
 
 def footer(canvas, doc):
     canvas.setFont('Noto', 8.5); canvas.setFillColor(HexColor('#33436a'))

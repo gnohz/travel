@@ -16,3 +16,11 @@ export type TravelData = {
   prep: { when: string; items: string[] }[];
   tips: string[]; help: { name: string; value: string }[];
 };
+export type VisaData = {
+  lead: string; facts: { name: string; value: string }[];
+  checklistTitle: string; checklist: { name: string; detail: string }[];
+  sections: { title: string; items: string[] }[];
+  lettersTitle: string; letters: { title: string; text: string }[];
+  officialTitle: string; official: { name: string; url: string }[];
+  postsTitle: string; postsNote: string; posts: { group: string; items: { title: string; date: string; url: string }[] }[];
+};

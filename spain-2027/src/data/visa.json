@@ -1,0 +1,98 @@
+{
+  "lead": "给需要申根签证的大人。拿美国护照的人不用办，也不用去签证中心。",
+  "facts": [
+    { "name": "去哪里", "value": "BLS 签证中心，5455 Wilshire Blvd, Suite 1011, Los Angeles 90036。以预约信上的地址为准。" },
+    { "name": "谁去", "value": "每个申请人本人到场，录指纹。提前 10 分钟到，迟到要重新约号。" },
+    { "name": "最晚哪天", "value": "2027 年 3 月 5 日前递交。目标是 1 月。" },
+    { "name": "要多久", "value": "至少留 15 个工作日，要补材料可能到 45 天。护照会留在那里，这段时间不能出国。" },
+    { "name": "多少钱", "value": "每人 $126：签证费 $106，服务费 $20。快递寄回加 $45，Prime Time 号加 $85。" },
+    { "name": "怎么付", "value": "签证费只收汇票，服务费用借记卡或现金。" }
+  ],
+  "checklistTitle": "每人带一整套",
+  "checklist": [
+    { "name": "申根签证申请表，两份", "detail": "每一栏都填，打印后用蓝笔签名。" },
+    { "name": "照片两张", "detail": "2×2 英寸，白底，近 6 个月拍的。" },
+    { "name": "护照原件和照片页复印件", "detail": "10 年内签发，至少两页空白，有效到 2027 年 7 月 5 日以后。" },
+    { "name": "在美居留证明原件和复印件", "detail": "绿卡或长期签证，有效到 2027 年 7 月 5 日以后。" },
+    { "name": "驾照或州 ID，和复印件", "detail": "证明住在洛杉矶领区。" },
+    { "name": "往返机票预订", "detail": "有本人姓名、预订号和航班号。签证下来前只订能退的。" },
+    { "name": "每一晚的酒店预订", "detail": "有地址和电话，日期和机票对得上，最好写上每个大人的名字。" },
+    { "name": "每天的行程", "detail": "一页就够：日期、城市、住哪里、城市之间怎么走。" },
+    { "name": "旅行医疗保险证明信", "detail": "全申根区有效，保额至少 3 万欧元（约 $50,000），含急诊、住院和送返，零自付额，无等待期。只带保险卡不收。" },
+    { "name": "最近 3 个月银行流水", "detail": "所有页，要银行签字或盖章。最新一期超过一周，再请银行开当前余额信。" },
+    { "name": "最近一期信用卡账单", "detail": "" },
+    { "name": "雇主信原件", "detail": "公司信头，写职位、入职时间、年薪和批准的假期，签字并盖章。" },
+    { "name": "最近 3 张工资单、W-2 和 1040 报税表", "detail": "" },
+    { "name": "旅行说明信", "detail": "本人签名，下面有样本。" },
+    { "name": "签证费汇票 $106", "detail": "抬头写 Consulate General of Spain in Los Angeles。" },
+    { "name": "服务费和快递费", "detail": "借记卡或零钱现金，信用卡不收。" }
+  ],
+  "sections": [
+    { "title": "不同情况", "items": [
+      "存款：领事馆写每人每天约 $150，前 3 个月余额至少约 $1,400。这趟按每人 $1,650 以上准备。",
+      "自己开公司：雇主信换成最近一年报税表、3 个月公司流水、公司注册文件和执照。",
+      "由配偶出钱：加公证过的资助信、配偶的公证证件复印件、工作和银行材料、结婚证明。不是英文或西班牙文的，要认证翻译。",
+      "经伦敦转机：有效的实体绿卡可以免英国过境签证，订票前请航空公司确认。"
+    ] },
+    { "title": "怎么约号", "items": [
+      "最难的是约号，现在就开始刷。",
+      "每个大人单独约一个单人号，不用家庭预约。同一天、时间挨着就行。",
+      "先刷普通号。一两周还没有合适的，就约 Prime Time，不拖到 2 月底。",
+      "只在 BLS 官网约，不找人代抢。",
+      "付款前核对日期、签证类型（Schengen，Tourism）、姓名、生日和护照号。"
+    ] },
+    { "title": "按这个顺序办", "items": [
+      "现在：查证件有效期，注册 BLS 账号，开始刷号。",
+      "定下出发日期后：订能退的机票和酒店，买保险，三样的日期要一致。",
+      "递交前两周：请公司开雇主信，拍照。",
+      "递交前一周内：去银行打印盖章的流水，买汇票。",
+      "前一天：全部打印，每人单独一套，再多印一份。手机截图不收。"
+    ] },
+    { "title": "别人踩过的坑", "items": [
+      "夫妻共用账户，也要每人带一整套流水和报税表。",
+      "照片查得很严，不合格要现场重拍，$20。",
+      "酒店预订上没有自己的名字，可能不收。",
+      "短信、贵宾室、代填表格都是自愿的，不影响出签。",
+      "复印 $1 一页，在家先印好。",
+      "洛杉矶近期有人 2–10 天出签，常见 90 天内多次入境，但不要按最快的安排。",
+      "递交后不要再改旅行日期。"
+    ] }
+  ],
+  "lettersTitle": "两封信的样本",
+  "letters": [
+    { "title": "旅行说明信", "text": "[Date]\nConsulate General of Spain in Los Angeles\n\nDear Visa Officer,\n\nI am applying for a short-stay Schengen visa to visit Spain as a tourist from [arrival date] to [departure date]. I will travel with [relationship and number of travelers]. We will visit Seville, Madrid and Barcelona during the school spring break.\n\nI live in [city], California, and work as [job title] at [employer]. I will return to work on [date]. My travel expenses will be paid by [myself / my spouse].\n\nMy flight and hotel reservations, travel insurance, bank statements and employment letter are enclosed.\n\nSincerely,\n[Signature, full name, passport number, phone]" },
+    { "title": "雇主信，用公司信头", "text": "[Date]\nTo the Consulate General of Spain in Los Angeles:\n\nThis letter confirms that [full name] has worked at [company] since [start date] as [job title], full time, with an annual salary of $[amount].\n\n[Full name] has approved vacation from [date] to [date] to travel to Spain, and will return to work on [date].\n\nSincerely,\n[Ink signature, name, title, phone, company stamp]" }
+  ],
+  "officialTitle": "官方网页",
+  "official": [
+    { "name": "BLS 洛杉矶签证中心，约号", "url": "https://usa.blsspainvisa.com/losangeles/" },
+    { "name": "BLS 旅游签证材料和表格", "url": "https://usa.blsspainvisa.com/losangeles/short-term-tourist.php" },
+    { "name": "BLS 附加服务价格", "url": "https://usa.blsspainvisa.com/losangeles/additionalservices.php" },
+    { "name": "西班牙驻洛杉矶领事馆，申根签证", "url": "https://www.exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx" }
+  ],
+  "postsTitle": "小红书经验",
+  "postsNote": "用手机上的小红书 App 打开。都是个人经验，和官网不一样时按官网办。",
+  "posts": [
+    { "group": "洛杉矶", "items": [
+      { "title": "F1 手搓西班牙申根签经验帖和问答", "date": "2026-12-11", "url": "https://www.rednote.com/discovery/item/6b1b3f30000000001f020000" },
+      { "title": "洛杉矶西班牙申根签过，绿卡，2 天出签", "date": "2026-11-05", "url": "https://www.rednote.com/discovery/item/6aebc9110000000003003bec" },
+      { "title": "如果可以不要去 LA 办理，有费用明细", "date": "2026-10-31", "url": "https://www.rednote.com/discovery/item/6ae57982000000001901d401" },
+      { "title": "洛杉矶 西班牙旅游签攻略", "date": "2026-10-23", "url": "https://www.rednote.com/discovery/item/6ada4b48000000002c011abd" },
+      { "title": "LA 西班牙申根签证 10 天下签详细攻略", "date": "2026-10-21", "url": "https://www.rednote.com/discovery/item/6ad7c152000000001e027f46" },
+      { "title": "2026 洛杉矶经验，两人版，讲家庭预约的坑", "date": "2026-09-04", "url": "https://www.rednote.com/discovery/item/6a936562000000000e03f000" },
+      { "title": "4 天出签，洛杉矶西班牙申根签证全攻略", "date": "2026-08-18", "url": "https://www.rednote.com/discovery/item/6a8544d8000000000f039800" },
+      { "title": "洛杉矶西班牙 DIY 签证答疑", "date": "2026-07-31", "url": "https://www.rednote.com/discovery/item/6a67ab55000000000100ed86" },
+      { "title": "洛杉矶最新，申根签证西班牙经验分享", "date": "2026-04-02", "url": "https://www.rednote.com/discovery/item/69cd834e0000000028009513" },
+      { "title": "在 LA 办理西班牙申根签", "date": "2026-02-08", "url": "https://www.rednote.com/discovery/item/69797ce6000000000a0339be" },
+      { "title": "1 月 30 日 F1 洛杉矶西班牙申根签递材料", "date": "2026-01-31", "url": "https://www.rednote.com/discovery/item/697d4a55000000002801fbd2" }
+    ] },
+    { "group": "其他城市，做对比", "items": [
+      { "title": "上海领区保姆级指南，国内办理", "date": "2026-11-11", "url": "https://www.rednote.com/discovery/item/6a6709920000000004029c79" },
+      { "title": "西班牙签证攻略美国版，旧金山约号难", "date": "2026-10-07", "url": "https://www.rednote.com/discovery/item/6ac6a258000000001901cc00" },
+      { "title": "DC 西班牙申根签历劫记，讲居住证明", "date": "2026-09-24", "url": "https://www.rednote.com/discovery/item/6ab2c696000000000e03b400" },
+      { "title": "芝加哥西班牙签证，两年多次", "date": "2026-01-04", "url": "https://www.rednote.com/discovery/item/695da2ca00000000220099d5" },
+      { "title": "在美国 DIY 申根签证，西班牙篇，旧金山家庭", "date": "2026-01-03", "url": "https://www.rednote.com/discovery/item/695b550e000000001a025d95" },
+      { "title": "纽约 BLS 西班牙签证全攻略", "date": "2025-10-31", "url": "https://www.rednote.com/discovery/item/6903bdbb0000000004029b86" }
+    ] }
+  ]
+}

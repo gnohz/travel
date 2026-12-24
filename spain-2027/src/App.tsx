@@ -1,14 +1,16 @@
 import { useEffect, useState, type CSSProperties } from 'react';
-import { ArrowRight, CalendarDays, Check, ChevronLeft, Clock, Download, Home, ListChecks, MapPin, Plane, RefreshCw, Smile, Ticket, TrainFront, ExternalLink } from 'lucide-react';
+import { ArrowRight, CalendarDays, Check, ChevronLeft, Clock, Download, Home, ListChecks, MapPin, Plane, RefreshCw, Smile, Ticket, TrainFront, ExternalLink, FileText } from 'lucide-react';
 import raw from './data/travel.json';
 import rawPhotos from './data/photos.json';
-import type { CityId, Day, Kind, Photo, Place, TravelData } from './data/types';
+import rawVisa from './data/visa.json';
+import type { CityId, Day, Kind, Photo, Place, TravelData, VisaData } from './data/types';
 import { palette, Scene } from './components/Art';
 import { dayFor, daysUntil, hasOptions, mapLinks, pictured, shortDate, visibleActs, type Option } from './services/trip';
 import { readLocal, writeLocal } from './services/storage';
 import { applyUpdate, checkForUpdate, startOffline, subscribeOffline, type OfflineState } from './services/offline';
 
 const data = raw as TravelData;
+const visa = rawVisa as VisaData;
 const photos = rawPhotos as Record<string, Photo>;
 const pdf = `${import.meta.env.BASE_URL}spain-2027-guide.pdf`;
 const kinds: Record<Kind, string> = { sight: '景点', museum: '美术馆', park: '公园和海', walk: '街区', show: '演出', food: '美食', trip: '一日游' };
@@ -102,6 +104,7 @@ function PrepPage({ offline }: { offline: OfflineState }) {
   const count = all.filter(i => done[i]).length;
   return <div className="wrap page"><h1>出发前要办的</h1><p className="lead">越靠上越急。勾选只保存在这台手机上。</p>
     <p className="progress"><span style={{ width: `${count / all.length * 100}%` }} /><b>{count} / {all.length} 件办好</b></p>
+    <a className="visa-link" href="#/visa"><FileText size={26} /><span><strong>西班牙签证怎么办</strong><small>材料清单、约号办法和小红书经验</small></span><ArrowRight size={20} /></a>
     <div className="prep">{data.prep.map((g, i) => <section key={g.when} className={i === 0 ? 'urgent' : ''}><h2>{g.when}</h2>{g.items.map(item => <label key={item}><input type="checkbox" checked={!!done[item]} onChange={() => toggle(item)} /><i><Check size={15} strokeWidth={3} /></i><span>{item}</span></label>)}</section>)}</div>
     <h2 className="gap">城市之间怎么走</h2><ul className="moves">{data.moves.map(m => <li key={m.when}>{m.how === '高铁' ? <TrainFront size={22} /> : <Plane size={22} />}<div><strong>{m.route}</strong><span>{m.when}，{m.how}</span><small>{m.note}</small></div></li>)}</ul>
     <div className="two"><section><h2>到了以后</h2><ul className="plain">{data.tips.map(t => <li key={t}>{t}</li>)}</ul></section>
@@ -111,15 +114,32 @@ function PrepPage({ offline }: { offline: OfflineState }) {
   </div>;
 }
 
+function VisaPage() {
+  const [done, setDone] = useState<Record<string, boolean>>(() => readLocal('visa', {}));
+  const toggle = (item: string) => { const nextDone = { ...done, [item]: !done[item] }; setDone(nextDone); writeLocal('visa', nextDone); };
+  const count = visa.checklist.filter(i => done[i.name]).length;
+  return <article className="wrap narrow page visa"><a className="back" href="#/prep"><ChevronLeft size={18} />准备</a><h1>西班牙签证怎么办</h1><p className="lead">{visa.lead}</p>
+    <dl className="facts">{visa.facts.map(f => <div key={f.name} className="row"><dt>{f.name}</dt><dd>{f.value}</dd></div>)}</dl>
+    <h2>{visa.checklistTitle}</h2><p className="lead">每人在自己的手机上勾选，只保存在那台手机上。</p>
+    <p className="progress"><span style={{ width: `${count / visa.checklist.length * 100}%` }} /><b>{count} / {visa.checklist.length} 样备好</b></p>
+    <div className="prep"><section>{visa.checklist.map(i => <label key={i.name}><input type="checkbox" checked={!!done[i.name]} onChange={() => toggle(i.name)} /><i><Check size={15} strokeWidth={3} /></i><span><b>{i.name}</b>{i.detail && <small>{i.detail}</small>}</span></label>)}</section></div>
+    {visa.sections.map(s => <section key={s.title}><h2>{s.title}</h2><ul className="plain">{s.items.map(i => <li key={i}>{i}</li>)}</ul></section>)}
+    <h2>{visa.lettersTitle}</h2><p className="lead">方括号里的内容照实改。</p>{visa.letters.map(l => <details key={l.title} className="letter"><summary>{l.title}</summary><p lang="en">{l.text}</p></details>)}
+    <h2>{visa.officialTitle}</h2><ul className="refs">{visa.official.map(o => <li key={o.url}><a href={o.url} target="_blank" rel="noreferrer">{o.name}<ExternalLink size={16} /></a></li>)}</ul>
+    <h2>{visa.postsTitle}</h2><p className="lead">{visa.postsNote}</p>{visa.posts.map(g => <section key={g.group}><h3>{g.group}</h3><ul className="refs">{g.items.map(p => <li key={p.url}><a href={p.url} target="_blank" rel="noreferrer"><span>{p.title}<small>{p.date}</small></span><ExternalLink size={16} /></a></li>)}</ul></section>)}
+    <p className="fine">规定和价格会调整，递交前再看一次官网。</p>
+  </article>;
+}
+
 export default function App() {
   const [page = '', id] = useRoute();
   const [offline, setOffline] = useState<OfflineState>({ ready: false, waiting: false, busy: false, message: '正在保存离线内容…' });
   useEffect(() => { void startOffline(); return subscribeOffline(setOffline); }, []);
   const place = page === 'place' ? placeOf(id) : undefined;
-  const section = page === 'place' ? 'places' : page || 'home';
+  const section = page === 'place' ? 'places' : page === 'visa' ? 'prep' : page || 'home';
   return <><a className="skip" href="#main" onClick={e => { e.preventDefault(); document.getElementById('main')?.focus(); }}>跳到正文</a>
     <header className="top"><a className="brand" href="#/"><b>西班牙</b><span>2027</span></a><nav aria-label="主导航">{nav.map(n => <a key={n.id} href={n.href} aria-current={section === n.id ? 'page' : undefined}><n.icon size={21} /><span>{n.label}</span></a>)}</nav></header>
-    <main id="main" tabIndex={-1}>{place ? <PlacePage place={place} /> : page === 'day' ? <DayPage key={id} day={dayFor(data.days, id)} /> : page === 'places' || page === 'place' ? <PlacesPage city={id} /> : page === 'prep' ? <PrepPage offline={offline} /> : <HomePage />}</main>
+    <main id="main" tabIndex={-1}>{place ? <PlacePage place={place} /> : page === 'day' ? <DayPage key={id} day={dayFor(data.days, id)} /> : page === 'places' || page === 'place' ? <PlacesPage city={id} /> : page === 'prep' ? <PrepPage offline={offline} /> : page === 'visa' ? <VisaPage /> : <HomePage />}</main>
     <footer><p>{data.title}</p><p>行程更新：{data.updatedAt}</p></footer>
   </>;
 }
