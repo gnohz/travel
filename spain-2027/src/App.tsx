@@ -43,10 +43,10 @@ function HomePage() {
   const over = daysUntil(data.days.at(-1)!.date) < 0;
   return <>
     <section className="hero">
-      <div className="hero-copy"><p className="hero-date">{data.dates}</p><h1>西班牙<br />三城之春</h1><p>两家人，八个晚上。先去看塞维利亚的游行，再到马德里划船，最后把高迪留给巴塞罗那。</p>{left > 0 ? <p className="count"><strong>{left}</strong> 天后出发</p> : !over && <a className="btn light" href="#/day">看今天的安排 <ArrowRight size={17} /></a>}</div>
+      <div className="hero-copy"><p className="hero-date">{data.dates}</p><h1>西班牙<br />三城之春</h1><p>两家人，九个晚上。先在马德里看名画、划船，再到塞维利亚看弗拉明戈，最后把高迪留给巴塞罗那。</p>{left > 0 ? <p className="count"><strong>{left}</strong> 天后出发</p> : !over && <a className="btn light" href="#/day">看今天的安排 <ArrowRight size={17} /></a>}</div>
       <div className="arcade">{data.cities.map(c => <a key={c.id} href={`#/places/${c.id}`} style={tone(c.id)}><span className="arch"><Scene city={c.id} /></span><strong>{c.name}</strong><span>{c.nights} 晚<br />{c.range}</span></a>)}</div>
     </section>
-    <section className="wrap block"><div className="head"><h2>十天怎么走</h2><a href="#/day">看每天详情 <ArrowRight size={16} /></a></div>
+    <section className="wrap block"><div className="head"><h2>十一天怎么走</h2><a href="#/day">看每天详情 <ArrowRight size={16} /></a></div>
       <ol className="strip">{data.days.map(d => <li key={d.date} style={tone(d.city)}><a href={`#/day/${d.date}`}><span className="strip-date"><b>{shortDate(d.date)}</b>{d.weekday}</span><span className="strip-text"><strong>{d.title}</strong><small>{d.line}</small></span><span className="strip-city">{cityName(d.city)}</span></a></li>)}</ol>
     </section>
     <section className="wrap block"><h2>三座城，三种味道</h2><div className="cities">{data.cities.map(c => <article key={c.id} style={tone(c.id)}><div className="city-top"><h3>{c.name}</h3><span lang="es">{c.native}</span></div><p>{c.line}</p><ul>{data.places.filter(p => p.city === c.id && p.tier === 1).map(p => <li key={p.id}><a href={`#/place/${p.id}`}>{p.name}</a></li>)}</ul><dl><dt>吃什么</dt><dd>{c.eat.join('、')}</dd><dt>气温</dt><dd>{c.temp}</dd></dl></article>)}</div></section>

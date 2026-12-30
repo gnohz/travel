@@ -43,7 +43,7 @@
     ] },
     { "title": "按这个顺序办", "items": [
       "现在：查证件有效期，注册 BLS 账号，开始刷号。",
-      "定下出发日期后：订能退的机票和酒店，买保险，三样的日期要一致。",
+      "接着：订能退的机票和酒店，买保险，日期都按 3 月 25 日到 4 月 4 日。",
       "递交前两周：请公司开雇主信，拍照。",
       "递交前一周内：去银行打印盖章的流水，买汇票。",
       "前一天：全部打印，每人单独一套，再多印一份。手机截图不收。"
@@ -60,7 +60,7 @@
   ],
   "lettersTitle": "两封信的样本",
   "letters": [
-    { "title": "旅行说明信", "text": "[Date]\nConsulate General of Spain in Los Angeles\n\nDear Visa Officer,\n\nI am applying for a short-stay Schengen visa to visit Spain as a tourist from [arrival date] to [departure date]. I will travel with [relationship and number of travelers]. We will visit Seville, Madrid and Barcelona during the school spring break.\n\nI live in [city], California, and work as [job title] at [employer]. I will return to work on [date]. My travel expenses will be paid by [myself / my spouse].\n\nMy flight and hotel reservations, travel insurance, bank statements and employment letter are enclosed.\n\nSincerely,\n[Signature, full name, passport number, phone]" },
+    { "title": "旅行说明信", "text": "[Date]\nConsulate General of Spain in Los Angeles\n\nDear Visa Officer,\n\nI am applying for a short-stay Schengen visa to visit Spain as a tourist from [arrival date] to [departure date]. I will travel with [relationship and number of travelers]. We will visit Madrid, Seville and Barcelona during the school spring break.\n\nI live in [city], California, and work as [job title] at [employer]. I will return to work on [date]. My travel expenses will be paid by [myself / my spouse].\n\nMy flight and hotel reservations, travel insurance, bank statements and employment letter are enclosed.\n\nSincerely,\n[Signature, full name, passport number, phone]" },
     { "title": "雇主信，用公司信头", "text": "[Date]\nTo the Consulate General of Spain in Los Angeles:\n\nThis letter confirms that [full name] has worked at [company] since [start date] as [job title], full time, with an annual salary of $[amount].\n\n[Full name] has approved vacation from [date] to [date] to travel to Spain, and will return to work on [date].\n\nSincerely,\n[Ink signature, name, title, phone, company stamp]" }
   ],
   "officialTitle": "官方网页",

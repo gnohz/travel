@@ -62,7 +62,7 @@ for d in data['days']:
         story.append(KeepTogether((first if i == 0 else []) + block))
     story.append(HRFlowable(width='100%', thickness=0, color=HexColor('#ffffff'), spaceAfter=14))
 
-for cid in ['sevilla', 'madrid', 'barcelona']:
+for cid in [c['id'] for c in data['cities']]:
     c = colors[cid]
     story += [PageBreak(), text(f'{city[cid]}去哪里玩', style(20, 30, c)), rule(c, 4)]
     for p in sorted((p for p in data['places'] if p['city'] == cid), key=lambda p: p['tier']):
