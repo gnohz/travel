@@ -43,7 +43,7 @@ function HomePage() {
   const over = daysUntil(data.days.at(-1)!.date) < 0;
   return <>
     <section className="hero">
-      <div className="hero-copy"><p className="hero-date">{data.dates}</p><h1>西班牙<br />三城之春</h1><p>两家人，九个晚上。先在马德里看名画、划船，再到塞维利亚看弗拉明戈，最后把高迪留给巴塞罗那。</p>{left > 0 ? <p className="count"><strong>{left}</strong> 天后出发</p> : !over && <a className="btn light" href="#/day">看今天的安排 <ArrowRight size={17} /></a>}</div>
+      <div className="hero-copy"><p className="hero-date">{data.dates}</p><h1>西班牙<br />三城之春</h1><p>两家人，九个晚上。先去看塞维利亚的游行，再到马德里划船，最后把高迪留给巴塞罗那。</p>{left > 0 ? <p className="count"><strong>{left}</strong> 天后出发</p> : !over && <a className="btn light" href="#/day">看今天的安排 <ArrowRight size={17} /></a>}</div>
       <div className="arcade">{data.cities.map(c => <a key={c.id} href={`#/places/${c.id}`} style={tone(c.id)}><span className="arch"><Scene city={c.id} /></span><strong>{c.name}</strong><span>{c.nights} 晚<br />{c.range}</span></a>)}</div>
     </section>
     <section className="wrap block"><div className="head"><h2>十一天怎么走</h2><a href="#/day">看每天详情 <ArrowRight size={16} /></a></div>
