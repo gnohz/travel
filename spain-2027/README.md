@@ -1,6 +1,6 @@
 # 西班牙 2027
 
-塞维利亚、马德里、巴塞罗那三城指南。独立的 Vite / React / TypeScript 应用，输出到 `/travel/spain-2027/`。
+马德里、塞维利亚、巴塞罗那三城指南。独立的 Vite / React / TypeScript 应用，输出到 `/travel/spain-2027/`。
 
 - 内容只改 `src/data/travel.json`，网页和 PDF 一起更新。
 - 换城市顺序时，同时改 `cities` 的日期、`days` 和 `moves`；测试会检查晚数、星期和闭馆日。
